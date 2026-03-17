@@ -1,0 +1,16 @@
+{
+  "resource": {
+    "genesyscloud_routing_wrapupcode": {
+      "Accounts_": {
+        "description": null,
+        "division_id": "*",
+        "name": "Accounts:"
+      },
+      "Accounts_Account_Closure": {
+        "description": null,
+        "division_id": "*",
+        "name": "Accounts:Account Closure"
+      }
+    }
+  }
+}
